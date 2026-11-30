@@ -1,3 +1,7 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 # Kompiler 0.8.0-alpha.1 — v11 derived reader candidate
 
 Local-first, read-only context compiler. This repository contains the complete Kompiler source, its v6/v7/v9/v10 readers and an **opt-in Framework v11 local adapter**. This is a developer candidate, not a Framework conformance certificate or a public publication service.
